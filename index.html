@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>云雀 S1 · 硬件研发与飞书项目入门</title>
+<link rel="stylesheet" href="src/style.css">
+<body>
+<header><button id="toc" aria-haspopup="dialog">☰　目录</button><span class="path">研发手记　 /　 </span><span id="chapter"></span><button id="refs">参考资料</button></header>
+<progress id="progress" aria-label="学习进度"></progress>
+<main id="page" tabindex="-1"></main>
+<footer>
+<div class="audio"><button id="play">▶ 讲解</button><button id="again" aria-label="重播本页讲解" title="重播">↻</button><input id="seek" type="range" min="0" max="100" value="0" aria-label="讲解进度"><span id="time"></span><span role="status" id="notice"></span></div>
+<div class="move"><button id="prev" aria-label="上一页">← <span>上一页</span></button><span id="counter" aria-live="polite"></span><button id="next" aria-label="下一页"><span>下一页</span> →</button></div>
+</footer><audio id="sound" preload="metadata"></audio>
+<dialog id="panel" aria-labelledby="label"><div class="heading"><strong id="label"></strong><button id="close" aria-label="关闭">关闭 ✕</button></div><div id="panelbody"></div></dialog>
+<script src="src/sources.js"></script><script src="src/course.js"></script><script src="src/app.js"></script></body></html>
